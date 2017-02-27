@@ -1,4 +1,4 @@
-Welcome to the AWS_EMR wiki!
+Welcome to the my wiki on AWS_EMR!
 
 Learn to run a Map Reduce program(using Python) in the Amazon cloud EMR service
 
@@ -10,19 +10,20 @@ Came across Athena - It is an interactive query service that makes it easy to an
 Very easy to get started. Athena has a tutorial. Using this tutorial, within 20mins I learnt to create the table, query the required results from S3.
 
 Query that I ran:
-``SELECT *``
-``FROM ``
-    ``(SELECT sender,``
-         ``count(sender) AS interactions``
-    ``FROM etl_results``
-    ``WHERE sender LIKE ('%@enron%')``
-            ``AND recipient NOT LIKE ('%@enron%')``
-            ``AND (datetimestamp LIKE ('2001-09-05%')``
-            ``OR datetimestamp LIKE ('2001-09-06%')``
-            ``OR datetimestamp LIKE ('2001-09-07%')``
-            ``OR datetimestamp LIKE ('2001-09-08%'))``
-    ``GROUP BY  sender )``
-``WHERE interactions > 1``
-``order by interactions desc``
-
+````SQL
+SELECT *
+FROM 
+    (SELECT sender,
+         count(sender) AS interactions
+    FROM etl_results
+    WHERE sender LIKE ('%@enron%')
+            AND recipient NOT LIKE ('%@enron%')
+            AND (datetimestamp LIKE ('2001-09-05%')
+            OR datetimestamp LIKE ('2001-09-06%')
+            OR datetimestamp LIKE ('2001-09-07%')
+            OR datetimestamp LIKE ('2001-09-08%'))
+    GROUP BY  sender )
+WHERE interactions > 1
+order by interactions desc
+````
 The results from Athena can be exported as CSV files
