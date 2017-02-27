@@ -27,3 +27,5 @@ WHERE interactions > 1
 order by interactions desc
 ````
 The results from Athena can be exported as CSV files
+
+There are some interesting blogs too to get started - https://aws.amazon.com/blogs/aws/amazon-athena-interactive-sql-queries-for-data-in-amazon-s3/
