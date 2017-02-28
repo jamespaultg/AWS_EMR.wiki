@@ -1,8 +1,5 @@
-Welcome to the my wiki on AWS_EMR!
-
-Learn to run a Map Reduce program(using Python) in the Amazon cloud EMR service
-
-Athena - Interactive SQL query of the AWS S3 object
+Welcome to the my wiki on AWS_Athena!
+# Athena - Interactive SQL query of the AWS S3 object
 I thought of checking the results of the Python Map Reduce scripts(read the Readme file to know more details on this), by querying the ETL results(several files) which is stored in AWS S3.
 
 Came across Athena - It is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL. Athena is serverless, so there is no infrastructure to setup or manage, and you can start analyzing data immediately.
